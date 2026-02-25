@@ -1,4 +1,4 @@
-public class Vehiculos {
+public class Empleado {
 
     //Atributes
     protected String nombre;
