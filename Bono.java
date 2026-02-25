@@ -1,23 +1,23 @@
-public class Cilindrada extends Vehiculos {
+public class Bono extends Empleado {
 
     //Atributes
     protected int bono;
 
     //Construct Calling the parent
-    public Cilindrada (String marca, String modelo, String topSpeed, int cilidraje) {
+    public bono (String nombre, String salario, int bono) {
         
-        super(marca, modelo, topSpeed);
+        super(nombre, salario);
 
-        this.cilidraje = cilidraje;
+        this.bono = bono;
     }
 
     //Override Method
     @Override
     public void ShowInfo() {
-        System.out.println("Hola!, este es otro Vehiculo incluyendo el numero de cilindros");
-        System.out.println("Marca: " + this.marca);   
-        System.out.println("Modelo: " + this.modelo);   
-        System.out.println("Velocidad Maxima: " + this.topSpeed);
-        System.out.println("Numero de Cilindros: " + this.cilidraje);
+        System.out.println("Hola!, Empleado con bono");   
+        System.out.println("Nombre: " + this.nombre);   
+        System.out.println("Salario: " + this.salario);
+        System.out.println("Bono: " + this.bono);
+        System.out.println("\n");
     }
 }
