@@ -11,7 +11,7 @@ public class Empleado {
     }
 
     //ShowInfo
-    public void ShowInfo() {
+    public void calcularSalario() {
         System.out.println("Hola!, Empleado sin bono");   
         System.out.println("Nombre: " + this.nombre);   
         System.out.println("Salario: " + this.salario);
