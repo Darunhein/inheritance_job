@@ -13,7 +13,7 @@ public class Bono extends Empleado {
 
     //Override Method
     @Override
-    public void ShowInfo() {
+    public void calcularSalario() {
         System.out.println("Hola!, Empleado con bono");   
         System.out.println("Nombre: " + this.nombre);   
         System.out.println("Salario: " + this.salario);
